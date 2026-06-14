@@ -1,0 +1,15 @@
+{
+  "name": "eptrade-cdp-session",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/eptrade-cdp-client.js",
+    "check": "node --check src/eptrade-cdp-client.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "playwright": "^1.49.1"
+  },
+  "devDependencies": {}
+}
